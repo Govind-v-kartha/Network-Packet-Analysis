@@ -173,14 +173,3 @@ Step 7: Tunnel teardown after inactivity
 - VPN redundancy
 - Multi-protocol VPN
 
-## Difficulty Level
-⭐⭐⭐⭐ Advanced
-
-## Time Estimate
-5-7 hours
-
-## Next Steps
-- Study certificate-based authentication
-- Learn SSLVPN
-- Explore VPN redundancy
-- Study advanced security policies
