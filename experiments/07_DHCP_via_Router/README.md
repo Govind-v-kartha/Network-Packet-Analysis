@@ -83,24 +83,3 @@ VLAN 30: 192.168.30.0/24 → Pool3
 Each with own gateway, DNS, etc.
 ```
 
-## Related Topics
-- DHCP Server (dedicated server)
-- DNS integration
-- VLAN with DHCP
-- DHCP snooping
-
-## Troubleshooting
-- Requests not reaching DHCP → Check ip helper-address
-- Wrong subnet assigned → Verify pool configuration
-- Interface issues → Check IP configuration on interfaces
-
-## Difficulty Level
-⭐⭐⭐ Intermediate
-
-## Time Estimate
-3-4 hours
-
-## Next Steps
-- Combine with VLAN for multi-network DHCP
-- Add DNS integration
-- Study DHCP security (snooping)
