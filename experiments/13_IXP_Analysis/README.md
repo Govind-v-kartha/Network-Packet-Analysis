@@ -284,14 +284,3 @@ d_total = 2 + 50 + 10 + 10,000 = 10,062 μs = 10.062 ms
 | **Wireshark** | Packet analysis |
 | **MTR** | Continuous traceroute |
 
-## Difficulty Level
-⭐⭐⭐ Intermediate-Advanced
-
-## Time Estimate
-4-5 hours
-
-## Next Steps
-- Study advanced networking metrics
-- Learn QoS optimization
-- Explore network simulation tools
-- Study BGP and routing policies
